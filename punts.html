@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Punts de venda · Cim i Gra</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Cim i Gra</a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html" aria-current="page">Punts de venda</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+    <a href="#">Cistella (0)</a>
+  </div>
+</header>
+
+<main>
+  <section class="hd">
+    <div class="wrap">
+      <h1>Punts de venda</h1>
+      <p>[Text d'introducció: on trobar els nostres cafès]</p>
+    </div>
+  </section>
+
+  <div class="filtres">
+    <div class="wrap">
+      <button class="pill" type="button">Totes les ciutats</button>
+      <button class="pill" type="button">[Ciutat 1]</button>
+      <button class="pill" type="button">[Ciutat 2]</button>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="fila" style="align-items:stretch">
+        <!-- Mapa: substitueix el .ph per un <iframe> d'OpenStreetMap (Exporta > Incrusta) -->
+        <div class="ph mapa-gran ample" role="img" aria-label="Mapa dels punts de venda"></div>
+
+        <div class="llista">
+          <!-- Cada .punt és un negoci físic (schema.org/Store). Latitud i longitud: coordenades reals. -->
+          <article class="caixa punt" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">[Nom del punt de venda 1]</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">[Carrer i número]</span>,
+              <span itemprop="postalCode">[00000]</span>
+              <span itemprop="addressLocality">[Ciutat]</span>
+            </p>
+            <p><meta itemprop="openingHours" content="Mo-Sa 09:00-20:00">Horari: [Dl-Ds 9:00-20:00]</p>
+            <p>Tel. <span itemprop="telephone">[000 000 000]</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="0.0"><meta itemprop="longitude" content="0.0"></span>
+            <a class="btn fosc" itemprop="hasMap" href="https://www.openstreetmap.org/">Com arribar</a>
+          </article>
+
+          <article class="caixa punt" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">[Nom del punt de venda 2]</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">[Carrer i número]</span>,
+              <span itemprop="postalCode">[00000]</span>
+              <span itemprop="addressLocality">[Ciutat]</span>
+            </p>
+            <p><meta itemprop="openingHours" content="Mo-Sa 09:00-20:00">Horari: [Dl-Ds 9:00-20:00]</p>
+            <p>Tel. <span itemprop="telephone">[000 000 000]</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="0.0"><meta itemprop="longitude" content="0.0"></span>
+            <a class="btn fosc" itemprop="hasMap" href="https://www.openstreetmap.org/">Com arribar</a>
+          </article>
+
+          <article class="caixa punt" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">[Nom del punt de venda 3]</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">[Carrer i número]</span>,
+              <span itemprop="postalCode">[00000]</span>
+              <span itemprop="addressLocality">[Ciutat]</span>
+            </p>
+            <p><meta itemprop="openingHours" content="Mo-Sa 09:00-20:00">Horari: [Dl-Ds 9:00-20:00]</p>
+            <p>Tel. <span itemprop="telephone">[000 000 000]</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="0.0"><meta itemprop="longitude" content="0.0"></span>
+            <a class="btn fosc" itemprop="hasMap" href="https://www.openstreetmap.org/">Com arribar</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="peu">
+  <div class="wrap">
+    <div><strong>Cim i Gra</strong><div>[Adreça] · [Correu]</div></div>
+    <div><a href="index.html">Inici</a> · <a href="cafes.html">Cafès</a> · <a href="contacte.html">Contacte</a></div>
+    <div>[Xarxes socials]</div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+/* Cim i Gra · estils compartits */
+:root {
+  --cafe:#4B2E1E;
+  --crema:#F3E9DC;
+  --fulla:#5F7A4F;
+  --caramel:#C08A4F;
+  --fosc:#2B1A10;
+  --vora:#D9C7AD
+  }
+
+* {
+  box-sizing: border-box
+  }
+
+body{
+  margin:0;
+  color:var(--fosc);
+  font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff;
+  }
+
+a {
+  color:var(--cafe);
+}
+
+:focus-visible {
+  outline:3px solid var(--caramel);
+  outline-offset:2px
+}
+
+h1,h2,h3,.logo {
+  font-family: Georgia,"Times New Roman",serif;
+}
+
+h2 {
+  font-size:1.75rem;
+  margin:0;
+  color:var(--cafe);
+}
+
+.wrap {
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 48px;
+}
+
+/* Franja de missatge i capçalera de navegació */
+.avis { 
+  background:var(--fulla);
+  color:#fff;
+  text-align:center;
+  padding:8px;
+  font-size:.9rem;
+}
+
+header {
+  border-bottom:1px solid var(--vora);
+}
+
+.nav { 
+  display:flex;
+  align-items:center;
+  gap:32px;
+  padding-top:16px;
+  padding-bottom:16px;
+}
+
+.nav nav { 
+  flex:1;
+}
+
+.logo {
+  font-size:1.4rem;
+  font-weight:700;
+  color:var(--cafe);
+  text-decoration:none;
+}
+
+.menu {
+  display:flex;
+  gap:28px;
+  justify-content:center;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.menu a {
+  text-decoration:none;
+  font-size:.95rem;
+}
+
+.menu a [aria-current="page"] {
+  font-weight:700;
+  text-decoration:underline;
+}
+
+/* Capçalera amb imatge de fons: posa la teva foto a img/capcalera.jpg */
+.hd{background:linear-gradient(rgba(43,26,16,.7),rgba(43,26,16,.7)),url("../img/capcalera.jpg") center/cover,var(--cafe);color:var(--crema)}
+.hd .wrap{min-height:240px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.hd h1{font-size:2.75rem;line-height:1.1;margin:0}
+.hd p{margin:0;max-width:620px}
+.hd.gran .wrap{min-height:460px}
+.hd.gran h1{font-size:3.25rem;max-width:620px}
+
+.btn{display:inline-block;background:var(--caramel);color:var(--fosc);border:0;border-radius:24px;padding:12px 28px;font:600 .95rem system-ui,sans-serif;text-decoration:none;cursor:pointer;align-self:flex-start}
+.btn.fosc{background:var(--cafe);color:var(--crema)}
+
+/* Seccions i files */
+.sec{padding:40px 0}
+.sec .wrap{display:flex;flex-direction:column;gap:20px}
+.crema{background:var(--crema)}
+.fila{display:flex;gap:24px;align-items:center}
+.fila>*{flex:1}
+.fila>.ample{flex:1.5}
+.text{display:flex;flex-direction:column;gap:16px}
+.text p{margin:0}
+.nota{font-size:.9rem;margin:0}
+
+/* Imatges de mostra: substitueix cada .ph per <img src="img/..." alt="..."> */
+.ph{display:block;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--cafe) 50%,transparent calc(50% + 1px)),linear-gradient(to bottom right,transparent calc(50% - 1px),var(--cafe) 50%,transparent calc(50% + 1px)),#E9DCC9;border:2px solid var(--cafe)}
+.gran-img{height:300px;border-radius:12px;width:100%;object-fit:cover}
+
+/* Targetes i graella de cafès (flexbox + grid) */
+.graella{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--vora);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph,.card img{height:180px;width:100%;object-fit:cover;border-radius:0;border-width:0 0 2px 0}
+.info{padding:16px;display:flex;flex-direction:column;gap:6px;font-size:.9rem}
+.info h3{margin:0;font-size:1rem}
+.preu{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-weight:700}
+.mes{width:36px;height:36px;border-radius:50%;border:0;background:var(--cafe);color:var(--crema);font-size:1.25rem;cursor:pointer}
+
+/* Filtres, àudio, vídeo i caixes */
+.filtres{background:var(--crema);padding:16px 0}
+.filtres .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.filtres .dreta{margin-left:auto}
+.pill{border:1px solid var(--cafe);background:#fff;color:var(--cafe);border-radius:20px;padding:8px 18px;font-size:.9rem;cursor:pointer}
+audio{width:100%}
+video{width:100%;aspect-ratio:16/9;background:var(--fosc);border-radius:12px}
+.caixa{background:#fff;border:2px dashed var(--cafe);border-radius:12px;padding:20px;font-size:.9rem}
+
+/* Formulari */
+.fm{display:flex;flex-direction:column;gap:16px}
+.fm label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;font-weight:600}
+.fm input,.fm textarea{border:2px solid var(--cafe);border-radius:8px;padding:10px;font:1rem system-ui,sans-serif}
+.costat{display:flex;flex-direction:column;gap:16px}
+.costat .caixa{background:var(--crema)}
+.mapa{height:200px;border-radius:12px;width:100%}
+
+/* Peu de pàgina */
+.peu{background:var(--fosc);color:#E9DCC9;font-size:.9rem;padding:32px 0;margin-top:auto}
+.peu .wrap{display:flex;justify-content:space-between;gap:24px}
+.peu a{color:#E9DCC9}
+.peu strong{font:700 1.25rem Georgia,serif;color:var(--crema)}
+body{display:flex;flex-direction:column;min-height:100vh}
+
+/* Adaptació a pantalles petites */
+@media (max-width:900px){
+  .graella{grid-template-columns:repeat(2,1fr)}
+  .fila{flex-direction:column;align-items:stretch}
+  .nav{flex-wrap:wrap;gap:12px 24px}
+  .nav nav{flex-basis:100%;order:3}
+  .menu{flex-wrap:wrap;justify-content:flex-start;gap:12px 20px}
+  .peu .wrap{flex-direction:column}
+}
+@media (max-width:560px){
+  .graella{grid-template-columns:1fr}
+  .wrap{padding:0 20px}
+  .hd h1,.hd.gran h1{font-size:2rem}
+  .hd.gran .wrap{min-height:320px}
+}
