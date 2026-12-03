@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La cistella · Cim i Gra</title>
+<meta name="description" content="La teva cistella de cafès Cim i Gra. Revisa els productes, les quantitats i el total abans de fer la comanda.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4B2E1E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contingut">Vés al contingut</a>
+<div class="avis">Enviament gratuït a partir de 35 €</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Cim i Gra</a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html">Punts de venda</a></li>
+        <li><a href="nosaltres.html">Nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+    <a class="cistella" href="cistella.html" aria-current="page">Cistella (<span data-cistella-count>0</span>)</a>
+  </div>
+</header>
+
+<main id="contingut">
+  <section class="hd hd-cistella">
+    <div class="wrap">
+      <h1>La cistella</h1>
+      <p>Revisa els cafès, les quantitats i el total abans de fer la comanda.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="buida" data-buida>La cistella està buida. <a href="cafes.html">Descobreix els nostres cafès</a>.</p>
+
+      <div class="fila fila--inici" data-contingut-cistella>
+        <section class="ample" aria-labelledby="titol-productes">
+          <h2 id="titol-productes" tabindex="-1" data-titol-productes>Productes</h2>
+          <ul class="linies" data-cistella-llista></ul>
+          <button class="enllac-boto" type="button" data-buidar>Buida la cistella</button>
+        </section>
+
+        <aside class="caixa resum" aria-labelledby="titol-resum">
+          <h2 id="titol-resum">Resum</h2>
+          <dl class="totals">
+            <div><dt>Subtotal</dt><dd data-subtotal>0,00 €</dd></div>
+            <div><dt>Enviament</dt><dd data-enviament>Gratuït</dd></div>
+            <div class="total"><dt>Total</dt><dd data-total>0,00 €</dd></div>
+          </dl>
+          <p class="nota">L&apos;enviament és gratuït a partir de 35 €. En cas contrari, és de 4,90 €.</p>
+          <p class="nota">Aquest lloc no té passarel·la de pagament. Per confirmar la comanda, envia&apos;ns la llista des del <a href="contacte.html">formulari de contacte</a> i t&apos;indicarem com pagar.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="peu">
+  <div class="wrap">
+    <div class="peu-info">
+      <strong>Cim i Gra</strong>
+      <p>Obrador i oficina · Carrer dels Ferrers, 14 · 17007 Girona</p>
+      <p><a href="mailto:hola@cimigra.cat">hola@cimigra.cat</a> · <a href="tel:+34972555012">972 555 012</a></p>
+    </div>
+    <nav aria-label="Enllaços del peu">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html">Punts de venda</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+        <li><a href="privacitat.html">Política de privadesa</a></li>
+      </ul>
+    </nav>
+    <div class="peu-xarxes">
+      <p>Segueix-nos</p>
+      <ul>
+        <li><a href="https://www.instagram.com/cimigra.cat">Instagram</a></li>
+        <li><a href="https://www.facebook.com/cimigra.cat">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@cimigra">YouTube</a></li>
+      </ul>
+    </div>
+    <p class="peu-copy">© 2026 Cim i Gra · Crèdits de les imatges a la <a href="privacitat.html#credits">política de privadesa</a></p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

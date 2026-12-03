@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafès d'especialitat · Cim i Gra</title>
+<meta name="description" content="Vuit cafès d'especialitat de Colòmbia, Etiòpia, Brasil i més, en format de 250 g. Compra'ls torrats a l'obrador de Girona.">
+<meta name="theme-color" content="#4B2E1E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contingut">Vés al contingut</a>
+<div class="avis">Enviament gratuït a partir de 35 €</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Cim i Gra</a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html" aria-current="page">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html">Punts de venda</a></li>
+        <li><a href="nosaltres.html">Nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+    <a class="cistella" href="cistella.html">Cistella (<span data-cistella-count>0</span>)</a>
+  </div>
+</header>
+
+<main id="contingut">
+  <section class="hd hd-cafes">
+    <div class="wrap">
+      <h1>Els nostres cafès</h1>
+      <p>Vuit cafès d&apos;especialitat seleccionats per la seva qualitat i procedència. Tots torrats a l&apos;obrador de Girona, en format de 250 g.</p>
+    </div>
+  </section>
+
+  <div class="filtres" aria-label="Filtres de cafès">
+    <div class="wrap">
+      <label>Origen
+        <select data-filtre="origen">
+          <option value="">Tots els orígens</option>
+          <option value="Etiòpia">Etiòpia</option>
+          <option value="Colòmbia">Colòmbia</option>
+          <option value="Brasil">Brasil</option>
+          <option value="Guatemala">Guatemala</option>
+          <option value="Kenya">Kenya</option>
+          <option value="Indonèsia">Indonèsia</option>
+          <option value="Diversos">Mescles</option>
+        </select>
+      </label>
+      <label>Torrat
+        <select data-filtre="torrat">
+          <option value="">Tots els torrats</option>
+          <option value="Clar">Clar</option>
+          <option value="Mitjà">Mitjà</option>
+          <option value="Fosc">Fosc</option>
+        </select>
+      </label>
+      <label>Tipus
+        <select data-filtre="tipus">
+          <option value="">Tots els tipus</option>
+          <option value="Monorigen">Monorigen</option>
+          <option value="Mescla">Mescla</option>
+        </select>
+      </label>
+      <label class="dreta">Ordenar per
+        <select data-ordenar>
+          <option value="nom">Nom (A-Z)</option>
+          <option value="preu-asc">Preu: de més baix a més alt</option>
+          <option value="preu-desc">Preu: de més alt a més baix</option>
+        </select>
+      </label>
+      <p class="resultats" data-resultats aria-live="polite">8 cafès</p>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="graella" data-catileg>
+        <article class="card" data-producte data-id="CAFE-001" data-nom="Yirgacheffe Lavat" data-preu="9.50" data-origen="Etiòpia" data-torrat="Clar" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-etiopia.jpg" alt="Grans de cafè torrat d&apos;Etiòpia de color castany clar" width="1280" height="854" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Yirgacheffe Lavat</h3>
+            <p class="meta">Etiòpia · Torrat clar · Monorigen</p>
+            <p itemprop="description">Bergamota, préssec i té verd.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-001"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="9.50">9,50 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Yirgacheffe Lavat a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-002" data-nom="Huila Panela" data-preu="8.90" data-origen="Colòmbia" data-torrat="Mitjà" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-colombia.jpg" alt="Grans de cafè de Colòmbia en primer pla" width="1280" height="850" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Huila Panela</h3>
+            <p class="meta">Colòmbia · Torrat mitjà · Monorigen</p>
+            <p itemprop="description">Caramel, poma verda i cacau.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-002"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="8.90">8,90 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Huila Panela a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-003" data-nom="Cerrado Avellana" data-preu="7.50" data-origen="Brasil" data-torrat="Mitjà" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-brasil.jpg" alt="Grans de cafè del Brasil torrats amb un to uniforme" width="1280" height="853" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Cerrado Avellana</h3>
+            <p class="meta">Brasil · Torrat mitjà · Monorigen</p>
+            <p itemprop="description">Avellana, xocolata amb llet i cacauet.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-003"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="7.50">7,50 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Cerrado Avellana a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-004" data-nom="Antigua Taronja" data-preu="8.50" data-origen="Guatemala" data-torrat="Mitjà" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-guatemala.jpg" alt="Grans de cafè de Guatemala en un primer pla de textura" width="800" height="533" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Antigua Taronja</h3>
+            <p class="meta">Guatemala · Torrat mitjà · Monorigen</p>
+            <p itemprop="description">Cacau fosc, taronja confitada i espècies suaus.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-004"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="8.50">8,50 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Antigua Taronja a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-005" data-nom="Nyeri Peaberry" data-preu="10.90" data-origen="Kenya" data-torrat="Clar" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-kenya.jpg" alt="Grans de cafè peaberry de Kenya, grans rodons i individuals" width="1280" height="852" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Nyeri Peaberry</h3>
+            <p class="meta">Kenya · Torrat clar · Monorigen</p>
+            <p itemprop="description">Grosella negra, cítrics i vi negre.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-005"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="10.90">10,90 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Nyeri Peaberry a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-006" data-nom="Mandheling Terra" data-preu="8.20" data-origen="Indonèsia" data-torrat="Fosc" data-tipus="Monorigen" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-sumatra.jpg" alt="Grans de cafè de Sumatra, de color fosc, en una safata de refredament" width="1280" height="1923" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Mandheling Terra</h3>
+            <p class="meta">Indonèsia · Torrat fosc · Monorigen</p>
+            <p itemprop="description">Cedre, fusta humida i cacau amarg.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-006"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="8.20">8,20 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Mandheling Terra a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-007" data-nom="Cim de Casa" data-preu="7.20" data-origen="Diversos" data-torrat="Mitjà" data-tipus="Mescla" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-blend.jpg" alt="Grans de cafè torrat sobre fons blanc" width="1280" height="960" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Cim de Casa</h3>
+            <p class="meta">Diversos · Torrat mitjà · Mescla</p>
+            <p itemprop="description">Caramel, xocolata i fruita seca.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option selected>En gra</option>
+                <option>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-007"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="7.20">7,20 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Cim de Casa a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-producte data-id="CAFE-008" data-nom="Espresso de Nit" data-preu="8.80" data-origen="Diversos" data-torrat="Fosc" data-tipus="Mescla" itemscope itemtype="https://schema.org/Product">
+          <img itemprop="image" src="img/cafe-mol.png" alt="Cafè mòlt fi en un bol de ceràmica amb una cullera de fusta" width="1024" height="1024" loading="lazy">
+          <div class="info">
+            <h3 itemprop="name">Espresso de Nit</h3>
+            <p class="meta">Diversos · Torrat fosc · Mescla</p>
+            <p itemprop="description">Xocolata negra, fruita seca i cos sedós.</p>
+            <p class="format">250 g</p>
+            <label class="molta">Mòlta
+              <select data-molta>
+                <option>En gra</option>
+                <option selected>Mòlt per a espresso</option>
+                <option>Mòlt per a filtre</option>
+                <option>Mòlt per a cafetera</option>
+              </select>
+            </label>
+            <meta itemprop="sku" content="CAFE-008"><meta itemprop="brand" content="Cim i Gra">
+            <div class="preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <p><span itemprop="price" content="8.80">8,80 €</span></p>
+              <meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock">
+              <button class="mes" type="button" data-afegir aria-label="Afegeix Espresso de Nit a la cistella">+</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec crema">
+    <div class="wrap">
+      <div class="fila">
+        <figure class="foto ample">
+          <img src="img/bosses.png" alt="Tres bosses de paper kraft amb etiqueta crema, sobre una taula de fusta amb grans de cafè" width="1024" height="1024" loading="lazy">
+        </figure>
+        <div class="text">
+          <h2>Format de 250 g</h2>
+          <p>Totes les bosses contenen 250 g de cafè. El paper kraft conserva el perfil aromàtic i la vàlvula unidireccional deixa sortir el CO₂ sense deixar entrar oxigen.</p>
+          <p>Per conservar-lo millor, guarda&apos;l en un lloc fresc i sec, ben tancat, i consumeix-lo en les sis setmanes següents a la data de torrat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2>Com triar el teu cafè</h2>
+      <div class="fila fila--alta">
+        <article class="caixa">
+          <h3>Espresso</h3>
+          <p>Mòlta fina i extracció de 25 a 30 segons. Ideal per a cafès intensos amb cos.</p>
+          <p><strong>Prova:</strong> Espresso de Nit.</p>
+        </article>
+        <article class="caixa">
+          <h3>Filtre (V60, Chemex)</h3>
+          <p>Mòlta mitjana. Els cafès d&apos;origen únic destaquen la fruita i les notes florals.</p>
+          <p><strong>Prova:</strong> Yirgacheffe Lavat.</p>
+        </article>
+        <article class="caixa">
+          <h3>Cafetera italiana o prensa</h3>
+          <p>Mòlta gruixuda o mitjana. Dóna un cafè ple i dolç, amb molt de cos.</p>
+          <p><strong>Prova:</strong> Cim de Casa.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="peu">
+  <div class="wrap">
+    <div class="peu-info">
+      <strong>Cim i Gra</strong>
+      <p>Obrador i oficina · Carrer dels Ferrers, 14 · 17007 Girona</p>
+      <p><a href="mailto:hola@cimigra.cat">hola@cimigra.cat</a> · <a href="tel:+34972555012">972 555 012</a></p>
+    </div>
+    <nav aria-label="Enllaços del peu">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html">Punts de venda</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+        <li><a href="privacitat.html">Política de privadesa</a></li>
+      </ul>
+    </nav>
+    <div class="peu-xarxes">
+      <p>Segueix-nos</p>
+      <ul>
+        <li><a href="https://www.instagram.com/cimigra.cat">Instagram</a></li>
+        <li><a href="https://www.facebook.com/cimigra.cat">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@cimigra">YouTube</a></li>
+      </ul>
+    </div>
+    <p class="peu-copy">© 2026 Cim i Gra · Crèdits de les imatges a la <a href="privacitat.html#credits">política de privadesa</a></p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Punts de venda · Cim i Gra</title>
+<meta name="description" content="Punts de venda de Cim i Gra a Barcelona, Girona i Vic, amb adreces, horaris, telèfons i mapa.">
+<meta name="theme-color" content="#4B2E1E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contingut">Vés al contingut</a>
+<div class="avis">Enviament gratuït a partir de 35 €</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Cim i Gra</a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html" aria-current="page">Punts de venda</a></li>
+        <li><a href="nosaltres.html">Nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+    <a class="cistella" href="cistella.html">Cistella (<span data-cistella-count>0</span>)</a>
+  </div>
+</header>
+
+<main id="contingut">
+  <section class="hd hd-punts">
+    <div class="wrap">
+      <h1>Punts de venda</h1>
+      <p>Pots trobar els nostres cafès a les tres botigues de Barcelona, Girona i Vic, i comprar-los directament a l&apos;obrador.</p>
+    </div>
+  </section>
+
+  <div class="filtres" aria-label="Filtres de ciutat">
+    <div class="wrap">
+      <div class="grup-pills" role="group" aria-label="Filtra per ciutat">
+        <button class="pill" type="button" data-ciutat="" data-mapa-src="https://www.openstreetmap.org/export/embed.html?bbox=2.10%2C41.36%2C2.88%2C42.03&amp;layer=mapnik" aria-pressed="true">Totes les ciutats</button>
+        <button class="pill" type="button" data-ciutat="Barcelona" data-mapa-src="https://www.openstreetmap.org/export/embed.html?bbox=2.1502%2C41.3975%2C2.1622%2C41.4055&amp;layer=mapnik&amp;marker=41.4015%2C2.1562" aria-pressed="false">Barcelona</button>
+        <button class="pill" type="button" data-ciutat="Girona" data-mapa-src="https://www.openstreetmap.org/export/embed.html?bbox=2.8173%2C41.9798%2C2.8293%2C41.9878&amp;layer=mapnik&amp;marker=41.9838%2C2.8233" aria-pressed="false">Girona</button>
+        <button class="pill" type="button" data-ciutat="Vic" data-mapa-src="https://www.openstreetmap.org/export/embed.html?bbox=2.2489%2C41.9267%2C2.2609%2C41.9347&amp;layer=mapnik&amp;marker=41.9307%2C2.2549" aria-pressed="false">Vic</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="fila fila--alta">
+        <div class="mapa" role="region" aria-label="Mapa amb els punts de venda">
+          <iframe data-mapa="punts" src="https://www.openstreetmap.org/export/embed.html?bbox=2.10%2C41.36%2C2.88%2C42.03&amp;layer=mapnik" title="Mapa de Cim i Gra amb els punts de venda de Barcelona, Girona i Vic" loading="lazy"></iframe>
+        </div>
+
+        <div class="llista">
+          <article class="caixa punt" data-punt data-ciutat="Barcelona" data-nom="Cim i Gra · Gràcia" data-adreca="Carrer de Verdi, 25 · 08012 Barcelona" data-lat="41.4015" data-lng="2.1562" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">Cim i Gra · Gràcia</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">Carrer de Verdi, 25</span> ·
+              <span itemprop="postalCode">08012</span>
+              <span itemprop="addressLocality">Barcelona</span>
+            </p>
+            <p>Horari: dilluns a divendres, de 9:00 a 20:30. Dissabte, de 10:00 a 20:00. Diumenge, tancat.</p>
+            <meta itemprop="openingHours" content="Mo-Fr 09:00-20:30"><meta itemprop="openingHours" content="Sa 10:00-20:00">
+            <p>Tel. <span itemprop="telephone">934 555 011</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="41.4015"><meta itemprop="longitude" content="2.1562"></span>
+            <a class="enllac" href="https://www.openstreetmap.org/?mlat=41.4015&amp;mlon=2.1562#map=17/41.4015/2.1562">Veure al mapa</a>
+          </article>
+
+          <article class="caixa punt" data-punt data-ciutat="Girona" data-nom="Cim i Gra · Girona Centre" data-adreca="Carrer de la Força, 12 · 17004 Girona" data-lat="41.9838" data-lng="2.8233" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">Cim i Gra · Girona Centre</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">Carrer de la Força, 12</span> ·
+              <span itemprop="postalCode">17004</span>
+              <span itemprop="addressLocality">Girona</span>
+            </p>
+            <p>Horari: de dilluns a dissabte, de 9:30 a 20:00. Diumenge, tancat.</p>
+            <meta itemprop="openingHours" content="Mo-Sa 09:30-20:00">
+            <p>Tel. <span itemprop="telephone">972 555 013</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="41.9838"><meta itemprop="longitude" content="2.8233"></span>
+            <a class="enllac" href="https://www.openstreetmap.org/?mlat=41.9838&amp;mlon=2.8233#map=17/41.9838/2.8233">Veure al mapa</a>
+          </article>
+
+          <article class="caixa punt" data-punt data-ciutat="Vic" data-nom="Cim i Gra · Vic" data-adreca="Plaça Major, 9 · 08500 Vic" data-lat="41.9307" data-lng="2.2549" itemscope itemtype="https://schema.org/Store">
+            <h3 itemprop="name">Cim i Gra · Vic</h3>
+            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <span itemprop="streetAddress">Plaça Major, 9</span> ·
+              <span itemprop="postalCode">08500</span>
+              <span itemprop="addressLocality">Vic</span>
+            </p>
+            <p>Horari: de dilluns a divendres, de 10:00 a 14:00 i de 16:30 a 20:00. Dissabte, de 10:00 a 14:00. Diumenge, tancat.</p>
+            <meta itemprop="openingHours" content="Mo-Fr 10:00-14:00,16:30-20:00"><meta itemprop="openingHours" content="Sa 10:00-14:00">
+            <p>Tel. <span itemprop="telephone">938 555 014</span></p>
+            <span itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates"><meta itemprop="latitude" content="41.9307"><meta itemprop="longitude" content="2.2549"></span>
+            <a class="enllac" href="https://www.openstreetmap.org/?mlat=41.9307&amp;mlon=2.2549#map=17/41.9307/2.2549">Veure al mapa</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="peu">
+  <div class="wrap">
+    <div class="peu-info">
+      <strong>Cim i Gra</strong>
+      <p>Obrador i oficina · Carrer dels Ferrers, 14 · 17007 Girona</p>
+      <p><a href="mailto:hola@cimigra.cat">hola@cimigra.cat</a> · <a href="tel:+34972555012">972 555 012</a></p>
+    </div>
+    <nav aria-label="Enllaços del peu">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="cafes.html">Cafès</a></li>
+        <li><a href="torrat.html">El nostre torrat</a></li>
+        <li><a href="punts.html">Punts de venda</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+        <li><a href="privacitat.html">Política de privadesa</a></li>
+      </ul>
+    </nav>
+    <div class="peu-xarxes">
+      <p>Segueix-nos</p>
+      <ul>
+        <li><a href="https://www.instagram.com/cimigra.cat">Instagram</a></li>
+        <li><a href="https://www.facebook.com/cimigra.cat">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@cimigra">YouTube</a></li>
+      </ul>
+    </div>
+    <p class="peu-copy">© 2026 Cim i Gra · Crèdits de les imatges a la <a href="privacitat.html#credits">política de privadesa</a></p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
